@@ -11,15 +11,18 @@ Certificações em Cibersegurança
 
 PRIVACIDADE E PROTEÇÃO DE DADOS (LGPD)
 Escola SENAI de Educação Online
+
 PREVENÇÃO E REAÇÃO AOS INCIDENTES CIBERNÉTICOS
 Escola SENAI de Educação Online
+
 POR DENTRO DA SEGURANÇA CIBERNÉTICA
-Escola SENAI "A. Jacob Lafer" Av. Santos Dumont, 300 - Ipiranguinha - Santo André/SP Reconhecida pela Portaria CEE nº 10/80.
+Escola SENAI "A. Jacob Lafer"
+
 CYBR - PRINCÍPIOS DE CIBERSEGURANÇA
-ESCOLA SENAI "PAULO ANTONIO SKAF" R. Niteroi, 180 - Centro - São Caetano do Sul/SP Autorizada pela Portaria CEE/GP nº313/03
+ESCOLA SENAI "PAULO ANTONIO SKAF"
+
 ÉTICA NA INTELIGÊNCIA ARTIFICIAL
-Escola SENAI de Educação Online e os cursos 
+Escola SENAI de Educação Online
 
-AWS_Cibersegurança
-
-Santander - Cibersegurança do Zero a prática
+AWS_Cibersegurança pela plataforma DIO
+Santander - Cibersegurança do Zero a prática pela plataforma DIO
