@@ -42,6 +42,8 @@ Paralelamente à minha experiência em segurança patrimonial, venho direcionand
 
 Minha formação complementar inclui estudos em temas como:
 
+- Santander - Cibersegurança do Zero a prática
+- AWS_Cibersegurança
 - Privacidade e Proteção de Dados (LGPD);
 - Prevenção e Reação a Incidentes Cibernéticos;
 - Princípios de Cibersegurança;
