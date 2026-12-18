@@ -25,4 +25,5 @@ ESCOLA SENAI "PAULO ANTONIO SKAF"
 Escola SENAI de Educação Online
 
 AWS_Cibersegurança pela plataforma DIO
+
 Santander - Cibersegurança do Zero a prática pela plataforma DIO
